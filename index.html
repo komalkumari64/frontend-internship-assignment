@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Frontend Internship Assignment</title>
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+
+
+    <!-- ========================= -->
+    <!-- TASK 1 -->
+    <!-- Exclusive Privileges -->
+    <!-- ========================= -->
+
+    <section id="exclusive-privileges">
+
+        <div class="privilege-container">
+
+            <h2 class="privilege-heading">
+                Exclusive Privileges
+            </h2>
+
+            <div class="privilege-slider">
+
+                <!-- Left Arrow -->
+                <button class="slider-btn prev-btn">
+                    &#10094;
+                </button>
+
+                <div class="cards-wrapper">
+
+                    <!-- Left Card -->
+
+                    <div class="card side-card left-card">
+
+                        <div class="card-inner">
+
+                            <h4>ENJOY BENEFITS</h4>
+
+                            <p>worth up to</p>
+
+                            <h3>₹500/- off</h3>
+
+                            <p>on your tickets.</p>
+
+                            <img src="assets/bookmyshow.png" alt="BookMyShow">
+
+                        </div>
+
+                    </div>
+
+                    <!-- Center Card -->
+
+                    <div class="card center-card">
+
+                        <div class="card-inner">
+
+                            <p>Avail</p>
+
+                            <h4>APPLE OFFER</h4>
+
+                            <p>with up to</p>
+
+                            <h3>₹7,000/- off</h3>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Right Card -->
+
+                    <div class="card side-card right-card">
+
+                        <div class="card-inner">
+
+                            <p>Get</p>
+
+                            <h4>ACTIVATION VOUCHER</h4>
+
+                            <p>with</p>
+
+                            <h3>Flat ₹1,200/- off.</h3>
+
+                            <img src="assets/ixigo.png" alt="Ixigo">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Right Arrow -->
+
+                <button class="slider-btn next-btn">
+                    &#10095;
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- ========================= -->
+    <!-- TASK 2 -->
+    <!-- Video Chapters -->
+    <!-- ========================= -->
+
+    <section id="video-chapters">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                Video Chapters
+            </h2>
+
+            <!-- Video Tabs -->
+
+            <div class="video-thumbnails">
+
+                <div class="video-item active-video" data-video="RJTCAL1DRro">
+                    Introduction Video
+                </div>
+
+                <div class="video-item" data-video="jj_aUFX8SV8">
+                    Product Demo
+                </div>
+
+                <div class="video-item" data-video="xmmxkmVSiq0">
+                    Customer Story
+                </div>
+
+            </div>
+
+            <!-- Main Video -->
+
+            <div class="video-player">
+
+                <iframe id="mainVideo" width="100%" height="500" src="https://www.youtube.com/embed/RJTCAL1DRro"
+                    frameborder="0" allowfullscreen>
+                </iframe>
+
+            </div>
+
+            <!-- Chapters -->
+
+            <div class="chapters-container">
+
+                <h3>Video Chapters</h3>
+
+                <ul id="chapterList">
+
+                    <li data-time="0">
+                        00:00 - Introduction
+                    </li>
+
+                    <li data-time="60">
+                        01:00 - Features Overview
+                    </li>
+
+                    <li data-time="180">
+                        03:00 - Product Walkthrough
+                    </li>
+
+                    <li data-time="300">
+                        05:00 - Benefits
+                    </li>
+
+                    <li data-time="420">
+                        07:00 - Summary
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- Auto Chapter Generator -->
+
+            <div class="chapter-generator">
+
+                <h3>Auto Chapter Generator</h3>
+
+                <input type="text" id="youtubeUrl" placeholder="Paste YouTube URL">
+
+                <button id="generateBtn">
+                    Generate Chapters
+                </button>
+
+                <div id="generatedChapters"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- ========================= -->
+    <!-- TASK 3 -->
+    <!-- Lead Form After 6 Seconds -->
+    <!-- ========================= -->
+
+    <section id="lead-form-video">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                Lead Generation Through Video
+            </h2>
+
+            <div class="video-player">
+
+                <iframe id="leadVideo" width="100%" height="500" src="https://www.youtube.com/embed/RJTCAL1DRro"
+                    frameborder="0" allowfullscreen>
+                </iframe>
+
+            </div>
+
+        </div>
+
+        <!-- Modal -->
+
+        <div id="leadModal" class="lead-modal">
+
+            <div class="modal-content">
+
+                <span id="closeModal">&times;</span>
+
+                <h3>Get More Information</h3>
+
+                <p> Please provide your details to continue watching the video.</p>
+
+                <form id="leadForm">
+
+                    <input type="text" placeholder="Full Name" required>
+
+                    <input type="email" placeholder="Email Address" required>
+
+                    <input type="tel" placeholder="Phone Number" required>
+
+                    <button type="submit">
+                        Submit
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
